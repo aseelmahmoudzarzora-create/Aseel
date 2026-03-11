@@ -1,0 +1,195 @@
+body{
+font-family:Poppins;
+margin:0;
+background:#f1f1f1;
+}
+
+.sidebar{
+position:fixed;
+width:300px;
+height:100%;
+background:#f44336;
+padding:40px 20px;
+}
+
+.sidebar h2{
+color:white;
+margin-bottom:40px;
+}
+
+.sidebar a{
+display:block;
+color:white;
+text-decoration:none;
+font-size:18px;
+padding:10px;
+}
+
+.sidebar a:hover{
+background:white;
+color:black;
+}
+
+.main{
+margin-left:320px;
+padding:50px;
+}
+
+h1{
+font-size:60px;
+}
+
+h2{
+color:#f44336;
+font-size:40px;
+}
+
+.line{
+width:50px;
+border:5px solid red;
+margin:20px 0;
+border-radius:5px;
+}
+.gallery{
+display:flex;
+flex-wrap:wrap;
+gap:30px;
+}
+
+.gallery img{
+width:48%;
+border-radius:6px;
+}
+.designers-container{
+display:grid;
+grid-template-columns:repeat(3, 250px);
+gap:30px;
+justify-content:start;
+margin-left:360px;
+}
+
+.designer-card{
+background:#f1f1f1;
+padding:5px;
+}
+
+.designer-card img{
+width:100%;
+}
+
+.designer-card h3{
+margin-top:5px;
+}
+
+.title{
+color:gray;
+}
+/* .designers h2{
+    padding: 360px;
+    
+
+} */
+
+.pricing-container{
+display:flex;
+gap:30px;
+justify-content:center;
+}
+
+.pricing-card{
+width:250px;
+background:#e5e5e5;
+text-align:center;
+}
+
+.basic-title{
+background:#666;
+color:white;
+padding:20px;
+margin:0;
+}
+
+.pro-title{
+background:#f44336;
+color:white;
+padding:20px;
+margin:0;
+}
+
+.pricing-card p{
+padding:15px;
+margin:0;
+border-bottom:1px solid #ccc;
+}
+
+.price{
+padding:30px;
+font-size:28px;
+}
+
+.price span{
+font-size:14px;
+color:#666;
+
+}
+
+
+
+button{
+margin:20px;
+padding:10px 25px;
+border:none;
+background:#ddd;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#555;
+color:white;
+}
+
+.red{
+background:#f44336;
+color:white;
+}
+
+.red:hover{
+background:#d32f2f;
+}
+.devo{
+    width: 400px;
+    height:300px;
+    margin-left: 300px;
+}
+@media (min-width:0px) and (max-width:425px){
+.devo{
+    background-color:red;
+    width: 100%;
+}
+
+h1{
+    color: red;
+}
+
+}
+
+@media (min-width:426px) and (max-width:768px){
+    .devo{
+        background-color: greenyellow;
+        margin: auto;
+    }
+    h1{
+        color: greenyellow;
+    }
+}
+
+@media (min-width:769px){
+    .devo{
+        background-color: blue;
+    
+    }
+    h1{
+        color: blue;
+    }
+}
